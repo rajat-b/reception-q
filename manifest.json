@@ -1,6 +1,6 @@
 {
- "name": "सवाल",
- "short_name": "सवाल",
+ "name": "Patient Questions",
+ "short_name": "Questions",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
